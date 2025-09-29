@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elisan Enfermería - Servicios de Enfermería a Domicilio en Bogotá</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="smooth-scroll">
+    <!-- Header/Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-blue-600">🏥 Elisan Enfermería</h1>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#inicio" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Inicio</a>
+                        <a href="#nosotros" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Nosotros</a>
+                        <a href="#servicios" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Servicios</a>
+                        <a href="#contacto" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Contacto</a>
+                        <a href="#trabaja" class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-700 transition-colors">Trabaja con Nosotros</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="#inicio" class="block text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Inicio</a>
+                <a href="#nosotros" class="block text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Nosotros</a>
+                <a href="#servicios" class="block text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Servicios</a>
+                <a href="#contacto" class="block text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-base font-medium">Contacto</a>
+                <a href="#trabaja" class="block bg-blue-600 text-white px-3 py-2 rounded-md text-base font-medium">Trabaja con Nosotros</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="gradient-bg pt-16 min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
+                    Elisan Enfermería
+                </h1>
+                <p class="text-xl md:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
+                    Servicios profesionales de enfermería a domicilio en Bogotá. Cuidado especializado, humano y confiable para ti y tu familia.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#servicios" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors">
+                        Ver Servicios
+                    </a>
+                    <a href="#contacto" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                        Contáctanos
+                    </a>
+                </div>
+                <div class="mt-12 text-blue-100">
+                    <p class="text-lg">📍 Cobertura exclusiva en Bogotá</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="nosotros" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Sobre Nosotros</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    En Elisan Enfermería nos dedicamos a brindar servicios de salud especializados en la comodidad de tu hogar
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Nuestra Misión</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Proporcionar servicios de enfermería de alta calidad a domicilio en Bogotá, garantizando atención personalizada, profesional y humana para mejorar la calidad de vida de nuestros pacientes y brindar tranquilidad a sus familias.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center p-4 bg-white rounded-lg shadow">
+                            <div class="text-2xl font-bold text-blue-600">24/7</div>
+                            <div class="text-sm text-gray-600">Disponibilidad</div>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-lg shadow">
+                            <div class="text-2xl font-bold text-blue-600">100%</div>
+                            <div class="text-sm text-gray-600">Profesional</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">¿Por qué elegirnos?</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <span class="text-gray-600">Personal altamente capacitado y certificado</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <span class="text-gray-600">Atención personalizada y humanizada</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <span class="text-gray-600">Cobertura completa en Bogotá</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <span class="text-gray-600">Equipos médicos de última tecnología</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-600 mr-3">✓</span>
+                            <span class="text-gray-600">Seguimiento continuo del paciente</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Nuestros Servicios</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ofrecemos una amplia gama de servicios de enfermería especializados para cubrir todas tus necesidades de salud
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cuidado de Adulto Mayor -->
+                <div class="service-card bg-gradient-to-br from-blue-50 to-indigo-100 p-6 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">👴</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cuidado de Adulto Mayor</h3>
+                    <p class="text-gray-600 mb-4">
+                        Atención personalizada, compañía y asistencia diaria para garantizar el bienestar y la seguridad de tus seres queridos.
+                    </p>
+                    <button onclick="openContactModal('Cuidado de Adulto Mayor')" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors w-full">
+                        CONTÁCTANOS
+                    </button>
+                </div>
+
+                <!-- Cuidados Postoperatorios -->
+                <div class="service-card bg-gradient-to-br from-green-50 to-emerald-100 p-6 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">🏥</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cuidados Postoperatorios</h3>
+                    <p class="text-gray-600 mb-4">
+                        Supervisión profesional, control de signos vitales, administración de medicamentos y apoyo en la recuperación tras una cirugía.
+                    </p>
+                    <button onclick="openContactModal('Cuidados Postoperatorios')" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors w-full">
+                        CONTÁCTANOS
+                    </button>
+                </div>
+
+                <!-- Enfermería Neonatal -->
+                <div class="service-card bg-gradient-to-br from-pink-50 to-rose-100 p-6 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">👶</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Enfermería Neonatal</h3>
+                    <p class="text-gray-600 mb-4">
+                        Servicios de enfermería especializados en el cuidado infantil, con dedicación y responsabilidad para su salud y desarrollo.
+                    </p>
+                    <button onclick="openContactModal('Enfermería Neonatal')" class="bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700 transition-colors w-full">
+                        CONTÁCTANOS
+                    </button>
+                </div>
+
+                <!-- Charlas Maternas -->
+                <div class="service-card bg-gradient-to-br from-purple-50 to-violet-100 p-6 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">🤱</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Charlas Maternas</h3>
+                    <p class="text-gray-600 mb-4">
+                        Orientación y acompañamiento para madres y familias en temas de lactancia, cuidados del recién nacido y preparación para la maternidad.
+                    </p>
+                    <button onclick="openContactModal('Charlas Maternas')" class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors w-full">
+                        CONTÁCTANOS
+                    </button>
+                </div>
+
+                <!-- Inyectología -->
+                <div class="service-card bg-gradient-to-br from-orange-50 to-amber-100 p-6 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">💉</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Inyectología</h3>
+                    <p class="text-gray-600 mb-4">
+                        Aplicamos medicamentos de forma segura y profesional, en la comodidad de tu hogar o en el hospital, garantizando confianza y cuidado en cada procedimiento.
+                    </p>
+                    <button onclick="openContactModal('Inyectología')" class="bg-orange-600 text-white px-4 py-2 rounded-lg hover:bg-orange-700 transition-colors w-full">
+                        CONTÁCTANOS
+                    </button>
+                </div>
+
+                <!-- Acompañamiento a Citas -->
+                <div class="service-card bg-gradient-to-br from-teal-50 to-cyan-100 p-6 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">🚗</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Acompañamiento a Citas</h3>
+                    <p class="text-gray-600 mb-4">
+                        Traslado y asistencia segura en consultas, procedimientos o estancias hospitalarias, brindando apoyo constante al paciente.
+                    </p>
+                    <button onclick="openContactModal('Acompañamiento a Citas')" class="bg-teal-600 text-white px-4 py-2 rounded-lg hover:bg-teal-700 transition-colors w-full">
+                        CONTÁCTANOS
+                    </button>
+                </div>
+
+                <!-- Atención en el Hogar -->
+                <div class="service-card bg-gradient-to-br from-indigo-50 to-blue-100 p-6 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">🏠</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Atención en el Hogar</h3>
+                    <p class="text-gray-600 mb-4">
+                        Servicios de enfermería en la comodidad de tu casa, garantizando un cuidado cercano, humano y profesional.
+                    </p>
+                    <button onclick="openContactModal('Atención en el Hogar')" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors w-full">
+                        CONTÁCTANOS
+                    </button>
+                </div>
+
+                <!-- Cuidado Hospitalario -->
+                <div class="service-card bg-gradient-to-br from-red-50 to-pink-100 p-6 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">🏥</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cuidado Hospitalario</h3>
+                    <p class="text-gray-600 mb-4">
+                        Brindamos acompañamiento humano y asistencia profesional en hospitales y clínicas, velando por el bienestar del paciente y la tranquilidad de su familia.
+                    </p>
+                    <button onclick="openContactModal('Cuidado Hospitalario')" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors w-full">
+                        CONTÁCTANOS
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Contáctanos</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Estamos aquí para ayudarte. Contáctanos para más información sobre nuestros servicios
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Información de Contacto</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="text-blue-600 mr-4 mt-1">📍</div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Ubicación</h4>
+                                <p class="text-gray-600">Bogotá, Colombia</p>
+                                <p class="text-sm text-gray-500">Cobertura en toda la ciudad</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-blue-600 mr-4 mt-1">📞</div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Teléfono</h4>
+                                <p class="text-gray-600">+57 (1) 123-4567</p>
+                                <p class="text-sm text-gray-500">Disponible 24/7</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-blue-600 mr-4 mt-1">📧</div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Email</h4>
+                                <p class="text-gray-600">info@elisanenfermeria.com</p>
+                                <p class="text-sm text-gray-500">Respuesta en 24 horas</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-blue-600 mr-4 mt-1">💬</div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900">WhatsApp</h4>
+                                <p class="text-gray-600">+57 300 123 4567</p>
+                                <p class="text-sm text-gray-500">Atención inmediata</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Envíanos un Mensaje</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Nombre Completo</label>
+                            <input type="text" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Teléfono</label>
+                            <input type="tel" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Servicio de Interés</label>
+                            <select class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Selecciona un servicio</option>
+                                <option value="adulto-mayor">Cuidado de Adulto Mayor</option>
+                                <option value="postoperatorio">Cuidados Postoperatorios</option>
+                                <option value="neonatal">Enfermería Neonatal</option>
+                                <option value="charlas">Charlas Maternas</option>
+                                <option value="inyectologia">Inyectología</option>
+                                <option value="acompañamiento">Acompañamiento a Citas</option>
+                                <option value="hogar">Atención en el Hogar</option>
+                                <option value="hospitalario">Cuidado Hospitalario</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Mensaje</label>
+                            <textarea rows="4" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Cuéntanos sobre tus necesidades..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 px-4 rounded-md hover:bg-blue-700 transition-colors font-semibold">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trabaja con Nosotros -->
+    <section id="trabaja" class="py-20 bg-blue-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Trabaja con Nosotros</h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
+                ¿Eres profesional de enfermería? Únete a nuestro equipo y forma parte de una empresa comprometida con la excelencia en el cuidado de la salud.
+            </p>
+            <div class="bg-white p-8 rounded-lg shadow-lg max-w-2xl mx-auto">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Formulario de Aplicación</h3>
+                <p class="text-gray-600 mb-6">
+                    Completa nuestro formulario de aplicación para formar parte del equipo de Elisan Enfermería.
+                </p>
+                <div class="mb-6">
+                    <input type="url" id="form-link" placeholder="Pega aquí el enlace de tu formulario de Google Forms o similar" class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <button onclick="openApplicationForm()" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                    Ir al Formulario de Aplicación
+                </button>
+                <div class="mt-6 text-sm text-gray-500">
+                    <p>Requisitos: Título profesional en enfermería, experiencia mínima de 2 años, disponibilidad de horarios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">🏥 Elisan Enfermería</h3>
+                    <p class="text-gray-300 mb-4">
+                        Servicios profesionales de enfermería a domicilio en Bogotá. Tu salud y bienestar son nuestra prioridad.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">📘</a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">📷</a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">💬</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Servicios</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>Cuidado de Adulto Mayor</li>
+                        <li>Cuidados Postoperatorios</li>
+                        <li>Enfermería Neonatal</li>
+                        <li>Charlas Maternas</li>
+                        <li>Inyectología</li>
+                        <li>Atención Domiciliaria</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>📍 Bogotá, Colombia</li>
+                        <li>📞 +57 (1) 123-4567</li>
+                        <li>📧 info@elisanenfermeria.com</li>
+                        <li>💬 +57 300 123 4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2024 Elisan Enfermería. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Contacto -->
+    <div id="contact-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-lg max-w-md w-full p-6">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-xl font-bold text-gray-900">Contactar por <span id="service-name"></span></h3>
+                <button onclick="closeContactModal()" class="text-gray-400 hover:text-gray-600">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <p class="text-gray-600 mb-6">Elige tu método de contacto preferido:</p>
+            <div class="space-y-3">
+                <a href="tel:+571234567" class="flex items-center p-3 bg-blue-50 rounded-lg hover:bg-blue-100 transition-colors">
+                    <span class="text-2xl mr-3">📞</span>
+                    <div>
+                        <div class="font-semibold text-gray-900">Llamar Ahora</div>
+                        <div class="text-sm text-gray-600">+57 (1) 123-4567</div>
+                    </div>
+                </a>
+                <a href="https://wa.me/573001234567" target="_blank" rel="noopener noreferrer" class="flex items-center p-3 bg-green-50 rounded-lg hover:bg-green-100 transition-colors">
+                    <span class="text-2xl mr-3">💬</span>
+                    <div>
+                        <div class="font-semibold text-gray-900">WhatsApp</div>
+                        <div class="text-sm text-gray-600">Mensaje directo</div>
+                    </div>
+                </a>
+                <a href="mailto:info@elisanenfermeria.com" class="flex items-center p-3 bg-purple-50 rounded-lg hover:bg-purple-100 transition-colors">
+                    <span class="text-2xl mr-3">📧</span>
+                    <div>
+                        <div class="font-semibold text-gray-900">Email</div>
+                        <div class="text-sm text-gray-600">info@elisanenfermeria.com</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Gracias por tu mensaje! Nos pondremos en contacto contigo pronto.');
+            this.reset();
+        });
+
+        // Contact modal functions
+        function openContactModal(serviceName) {
+            document.getElementById('service-name').textContent = serviceName;
+            document.getElementById('contact-modal').classList.remove('hidden');
+        }
+
+        function closeContactModal() {
+            document.getElementById('contact-modal').classList.add('hidden');
+        }
+
+        // Application form function
+        function openApplicationForm() {
+            const formLink = document.getElementById('form-link').value;
+            if (formLink && formLink.startsWith('http')) {
+                window.open(formLink, '_blank', 'noopener,noreferrer');
+            } else {
+                alert('Por favor, pega un enlace válido del formulario de aplicación.');
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Close modal when clicking outside
+        document.getElementById('contact-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeContactModal();
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'986808984035288e',t:'MTc1OTExMjc2NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+
